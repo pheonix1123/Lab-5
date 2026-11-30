@@ -2,7 +2,6 @@
 using namespace std;
 #include <cmath>
 
-
 /** Завдання 1. Варіант 31 **/
 
 void task1()
