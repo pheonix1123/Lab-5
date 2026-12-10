@@ -37,22 +37,22 @@ void task1()
         cout << "Введіть y: ";
         cin >> y;
     
-    //Перевіряємо коричневу область
-    if (
-        //Ліва частина фігури
-        (x >= -2 * r && x <= -r && y >= 0 && y <= x + 2 * r)
-        ||
-        //Права частина фігури
-        (x >= -r && x <= 0 && y >= -x &&
-        (x + r) * (x + r) + y * y <= r * r)
-        )
-    {
-        count++;
+        //Перевіряємо коричневу область
+        if (
+            //Ліва частина фігури
+            (x >= -2 * r && x <= -r && y >= 0 && y <= x + 2 * r)
+            ||
+            //Права частина фігури
+            (x >= -r && x <= 0 && y >= -x &&
+            (x + r) * (x + r) + y * y <= r * r)
+            )
+        {
+            count++;
+        }
     }
-}
     
-//Виводимо результат
-cout << "Кількість точок: " << count << endl;
+    //Виводимо результат
+    cout << "Кількість точок: " << count << endl;
 
 }
 
@@ -141,41 +141,39 @@ int main()
     //Повторюємо меню
     do
     {
-    
         cout << "Виберіть завдання: ";
-
         cin >> menu;
     
-    if (cin.fail())
-    {
-        cout << "wrong input " << endl;
-        return 0;
-    }
+        if (cin.fail())
+        {
+            cout << "wrong input " << endl;
+            return 0;
+        }
     
-switch (menu)
-   {
-    case 1:
-        task1(); 
-        break;
+        switch (menu)
+        {
+            case 1:
+                task1(); 
+                break;
         
-    case 2:
-        task2();
-        break;
+            case 2:
+                task2();
+                break;
         
-    case 3:
-        task3();
-        break;
+            case 3:
+                task3();
+                break;
     
-    case -1:
-        cout << "Exit " << endl;
-        break;
+            case -1:
+                cout << "Exit " << endl;
+                break;
         
-    default:
-        cout << "Wrong task " << endl;
-        break;
+            default:
+                cout << "Wrong task " << endl;
+                break;
+        }
     }
-}
-while (menu != -1);
+    while (menu != -1);
 
     return 0;
 }
