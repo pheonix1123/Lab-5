@@ -1,6 +1,7 @@
 #include <iostream>
-using namespace std;
 #include <cmath>
+
+using namespace std;
 
 /*Завдання 1. Варіант 31
 Дано радіус r та координати n точок.
@@ -25,16 +26,16 @@ void task1()
         return;
     }
     
-//Перебираємо всі точки
-for (int i = 1; i <= n; i++)
-{
+    //Перебираємо всі точки
+    for (int i = 1; i <= n; i++)
+    {
         
-    //Вводимо координати
-    cout << "Введіть x: ";
-    cin >> x;
+        //Вводимо координати
+        cout << "Введіть x: ";
+        cin >> x;
     
-    cout << "Введіть y: ";
-    cin >> y;
+        cout << "Введіть y: ";
+        cin >> y;
     
     //Перевіряємо коричневу область
     if (
@@ -137,13 +138,13 @@ int main()
 {
     int menu;
     
-//Повторюємо меню
-do
-{
+    //Повторюємо меню
+    do
+    {
     
-    cout << "Виберіть завдання: ";
+        cout << "Виберіть завдання: ";
 
-    cin >> menu;
+        cin >> menu;
     
     if (cin.fail())
     {
